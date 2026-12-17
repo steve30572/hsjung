@@ -303,6 +303,7 @@ html[data-theme="dark"] .venue-tag {
 .venue-npj    { --venue: #0f766e; }
 .venue-eswa   { --venue: #475569; }
 .venue-workshop { --venue: #64748b; }
+.venue-iclr   { --venue: #15803d; }
 .pub-links {
   display: flex;
   gap: 6px;
